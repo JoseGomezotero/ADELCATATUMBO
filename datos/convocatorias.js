@@ -3,54 +3,66 @@
 window.CONVOCATORIAS = [
  {
   "publicado": true,
-  "codigo": "ADEL-PRO-004-2026",
-  "titulo": "Profesional Socioempresarial",
+  "codigo": "ADEL-PRO-013-2026",
+  "titulo": "Ejecución a todo costo de un ciclo de cebolla ocañera y fríjol en seis hectáreas",
   "tipo": "Contratación",
   "estado": "auto",
-  "apertura": "2026-11-20",
-  "cierre": "2026-11-29",
+  "apertura": "2026-12-15",
+  "cierre": "2026-12-29",
   "hora_cierre": "23:59",
-  "fin_evaluacion": null,
+  "fin_evaluacion": "2027-01-07",
   "prorroga": null,
   "prorroga_documento": null,
-  "lugar": "Ocaña, con desplazamiento a Hacarí, La Playa de Belén, San Calixto y El Carmen",
-  "resumen": "Contratación de un/a Profesional Socioempresarial para liderar el diagnóstico organizativo y socioempresarial de las cinco organizaciones beneficiarias e implementar los planes de fortalecimiento organizativo, en el proyecto Cebolla ocañera, raíz de paz.",
-  "objeto": "Prestar servicios profesionales como Profesional Socioempresarial para liderar, coordinar y ejecutar de manera directa el diagnóstico organizativo y socioempresarial de las cinco organizaciones beneficiarias del proyecto (ASPROCEMA, ASOPACA, ASOCAMSANC, ASOPORDCEDROS y ASOEC), así como liderar e implementar en terreno el componente socioempresarial y los planes de fortalecimiento organizativo, sirviendo además de enlace operativo y técnico territorial con las consultorías especializadas de Fortalecimiento Organizativo y de Empoderamiento Comunitario e Innovación Social.",
-  "proyecto": "Cebolla ocañera, raíz de paz: una apuesta por el desarrollo sostenible y el bienestar de las comunidades rurales en el Catatumbo",
+  "lugar": "Ábrego, Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen",
+  "resumen": "Selección de contratista (persona jurídica) para establecer una hectárea demostrativa en Ábrego y reactivar un ciclo productivo de cebolla ocañera y fríjol por organización en cinco municipios, con dotación de cinco biofábricas, bajo el modelo tecnológico validado.",
+  "objeto": "ADEL Catatumbo invita a personas jurídicas legalmente constituidas a presentar propuestas para un contrato de ejecución integral a todo costo, de naturaleza mixta, para el establecimiento y manejo de seis (6) hectáreas con un único ciclo productivo de cebolla ocañera y fríjol (cultivo de recuperación) por hectárea: una hectárea demostrativa en Ábrego (Línea AI.3.5) y una hectárea por organización en Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen (Línea AI.3.6). Incluye la dotación y puesta en funcionamiento de cinco (5) biofábricas, insumos, semillas, herramientas, mano de obra, un profesional en Agronomía en los meses 4 y 5, y servicios técnicos de coordinación operativa en campo. No incluye sistemas de riego.",
+  "proyecto": "Cebolla ocañera, raíz de paz: una apuesta por el desarrollo sostenible y el bienestar de las comunidades rurales en el Catatumbo (Expediente 2025-PRYC-11637)",
   "financiador": "AECID, implementado por ASAD en asocio con la Red ADELCO",
-  "presupuesto": "$24.000.000 COP, exento de IVA (seis pagos de $4.000.000 contra entrega de productos)",
-  "plazo": "6 meses, del 11 de diciembre de 2026 al 10 de junio de 2027",
-  "imagen": "documentos/convocatorias/ADEL-PRO-004-2026.jpg",
-  "terminos": "documentos/convocatorias/ADEL-PRO-004-2026.pdf",
+  "presupuesto": "$180.000.000 COP sin IVA (CUC vigente): Línea AI.3.5 Ábrego $30.086.000 y Línea AI.3.6 cinco municipios $149.914.000",
+  "plazo": "7 meses desde el acta de inicio (1 mes de alistamiento y 6 meses de ejecución productiva y cierre)",
+  "imagen": "documentos/convocatorias/ADEL-PRO-013-2026.jpg",
+  "terminos": "documentos/convocatorias/ADEL-PRO-013-2026.pdf",
   "correo": "contabilidadadelcatatumbo@gmail.com",
-  "asunto": "POSTULACION PROFESIONAL SOCIOEMPRESARIAL – [nombre]",
-  "entregaFisica": "Sobre cerrado en la Carrera 10 N.º 12-48, Local 3, Barrio Carretera Central, Ocaña",
+  "asunto": "PROPUESTA ADEL-PRO-013-2026 – Un ciclo por hectárea en seis hectáreas (Ábrego, Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen) – Proyecto Cebolla Ocañera – [nombre de la organización]",
+  "entregaFisica": null,
   "requisitos": [
-   "Carta de presentación de la postulación (Anexo 1 de los términos)",
-   "Hoja de vida con soportes de formación y experiencia",
-   "Fotocopia de la cédula de ciudadanía",
-   "RUT actualizado (generado hace máximo 3 meses)",
-   "Propuesta técnica y económica",
-   "Profesional en ingenierías, ciencias sociales, económicas, administrativas o humanas (posgrado afín se valora)",
-   "Mínimo 3 años de experiencia profesional general",
-   "Al menos 2 años de experiencia en fortalecimiento organizativo, asociativo y empresarial con comunidades rurales u organizaciones campesinas"
+   "Persona jurídica con certificado de existencia y representación legal de máximo 30 días y RUT con actividad acorde al objeto",
+   "Documento, RUT y antecedentes (Procuraduría, Contraloría, Policía, medidas correctivas, delitos sexuales y Redam) del representante legal",
+   "Estados financieros 2025 firmados por contador: liquidez ≥ 1,0 y endeudamiento ≤ 70 %",
+   "Declaración de renta del último año y certificado de pago de seguridad social y parafiscales",
+   "Experiencia: de 1 a 4 contratos en los últimos 10 años en proyectos agrícolas o agroecológicos que sumen al menos $54.000.000",
+   "Equipo con un profesional titulado en Agronomía disponible en los meses 4 y 5 y un responsable de coordinación operativa de campo",
+   "Propuesta en tres secciones: documentos habilitantes, propuesta técnica (70 %) y propuesta económica sin IVA por siete capítulos (30 %)",
+   "Garantías de cumplimiento (20 %) y calidad del servicio (10 %) si resulta adjudicatario"
   ],
   "cronograma": [
    {
     "actividad": "Publicación de la invitación",
-    "fecha": "20 de noviembre de 2026"
+    "fecha": "15 de diciembre de 2026"
    },
    {
-    "actividad": "Cierre de recepción de candidaturas",
-    "fecha": "29 de noviembre de 2026, 11:59 p.m."
+    "actividad": "Preguntas y aclaraciones",
+    "fecha": "Hasta el 18 de diciembre de 2026"
    },
    {
-    "actividad": "Evaluación de candidaturas",
-    "fecha": "A partir del 30 de noviembre de 2026"
+    "actividad": "Respuestas a aclaraciones",
+    "fecha": "20 de diciembre de 2026"
    },
    {
-    "actividad": "Inicio del contrato",
-    "fecha": "11 de diciembre de 2026"
+    "actividad": "Cierre de recepción de propuestas",
+    "fecha": "29 de diciembre de 2026, 11:59 p.m."
+   },
+   {
+    "actividad": "Evaluación de propuestas",
+    "fecha": "30 de diciembre de 2026 al 6 de enero de 2027"
+   },
+   {
+    "actividad": "Comunicación al seleccionado",
+    "fecha": "7 de enero de 2027"
+   },
+   {
+    "actividad": "Suscripción del contrato",
+    "fecha": "A partir del 8 de enero de 2027"
    }
   ]
  },

@@ -4,6 +4,8 @@
    convierte los archivos datos/*.json (que se editan desde el
    panel Pages CMS) en datos/*.js, que son los que leen las páginas.
    Uso local:  node scripts/construir.js
+   Con --salida publico, además copia el sitio a la carpeta "publico"
+   sin los archivos internos (es la carpeta que publica Netlify).
    No necesita instalar nada.
    ========================================================= */
 const fs = require("fs");
@@ -88,3 +90,29 @@ if (previa) {
 }
 
 if (errores) process.exit(1);
+
+/* ---------- Carpeta de publicación (--salida publico) ----------
+   Copia solo lo que debe verse en internet: deja fuera scripts,
+   configuración del panel, GitHub, SQL de Supabase y notas internas. */
+const iSalida = process.argv.indexOf("--salida");
+if (iSalida > -1) {
+  const nombreSalida = process.argv[iSalida + 1] || "publico";
+  const salida = path.join(raiz, nombreSalida);
+  const EXCLUIR = new Set([".git", ".github", "scripts", "node_modules", nombreSalida,
+    ".pages.yml", "netlify.toml", ".gitignore", ".htaccess", "LEEME.txt", "mockup.html",
+    "intranet/supabase", ".DS_Store", "Thumbs.db"]);
+  fs.rmSync(salida, { recursive: true, force: true });
+  let copiados = 0;
+  const copiar = (rel) => {
+    const o = path.join(raiz, rel);
+    for (const n of fs.readdirSync(o)) {
+      const r = rel ? rel + "/" + n : n;
+      if (EXCLUIR.has(r) || EXCLUIR.has(n)) continue;
+      const st = fs.statSync(path.join(raiz, r));
+      if (st.isDirectory()) { fs.mkdirSync(path.join(salida, r), { recursive: true }); copiar(r); }
+      else if (!n.startsWith("LEEME")) { fs.mkdirSync(path.dirname(path.join(salida, r)), { recursive: true }); fs.copyFileSync(path.join(raiz, r), path.join(salida, r)); copiados++; }
+    }
+  };
+  copiar("");
+  console.log(`✓ Carpeta "${nombreSalida}" lista (${copiados} archivos, sin archivos internos)`);
+}

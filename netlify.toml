@@ -1,11 +1,14 @@
 # Configuración de Netlify · ADEL Catatumbo
-# En cada cambio guardado en GitHub (o desde el panel Pages CMS),
-# Netlify ejecuta el script que convierte datos/*.json en datos/*.js
+# En cada publicación, Netlify convierte datos/*.json en datos/*.js
+# y publica la carpeta "publico" (sin scripts ni archivos internos).
 [build]
-  command = "node scripts/construir.js"
-  publish = "."
+  command = "node scripts/construir.js --salida publico"
+  publish = "publico"
+  # Ahorro de créditos: solo se construyen "main" (sitio oficial)
+  # y "edicion" (vista previa del panel). Cualquier otra rama se omite.
+  ignore = "if [ \"$BRANCH\" = \"main\" ] || [ \"$BRANCH\" = \"edicion\" ]; then exit 1; else exit 0; fi"
 
-# No publicar archivos internos
+# Respaldo: aunque se publique la raíz, no mostrar archivos internos
 [[redirects]]
   from = "/scripts/*"
   to = "/404.html"
