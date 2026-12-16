@@ -3,6 +3,71 @@
 window.CONVOCATORIAS = [
  {
   "publicado": true,
+  "codigo": "ADEL-PRO-013-2026",
+  "titulo": "Ejecución a todo costo de un ciclo de cebolla ocañera y fríjol en seis hectáreas",
+  "tipo": "Contratación",
+  "estado": "auto",
+  "apertura": "2026-12-15",
+  "cierre": "2026-12-29",
+  "hora_cierre": "23:59",
+  "fin_evaluacion": "2027-01-07",
+  "prorroga": null,
+  "prorroga_documento": null,
+  "lugar": "Ábrego, Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen",
+  "resumen": "Selección de contratista (persona jurídica) para establecer una hectárea demostrativa en Ábrego y reactivar un ciclo productivo de cebolla ocañera y fríjol por organización en cinco municipios, con dotación de cinco biofábricas, bajo el modelo tecnológico validado.",
+  "objeto": "ADEL Catatumbo invita a personas jurídicas legalmente constituidas a presentar propuestas para un contrato de ejecución integral a todo costo, de naturaleza mixta, para el establecimiento y manejo de seis (6) hectáreas con un único ciclo productivo de cebolla ocañera y fríjol (cultivo de recuperación) por hectárea: una hectárea demostrativa en Ábrego (Línea AI.3.5) y una hectárea por organización en Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen (Línea AI.3.6). Incluye la dotación y puesta en funcionamiento de cinco (5) biofábricas, insumos, semillas, herramientas, mano de obra, un profesional en Agronomía en los meses 4 y 5, y servicios técnicos de coordinación operativa en campo. No incluye sistemas de riego.",
+  "proyecto": "Cebolla ocañera, raíz de paz: una apuesta por el desarrollo sostenible y el bienestar de las comunidades rurales en el Catatumbo (Expediente 2025-PRYC-11637)",
+  "financiador": "AECID, implementado por ASAD en asocio con la Red ADELCO",
+  "presupuesto": "$180.000.000 COP sin IVA (CUC vigente): Línea AI.3.5 Ábrego $30.086.000 y Línea AI.3.6 cinco municipios $149.914.000",
+  "plazo": "7 meses desde el acta de inicio (1 mes de alistamiento y 6 meses de ejecución productiva y cierre)",
+  "imagen": "documentos/convocatorias/ADEL-PRO-013-2026.jpg",
+  "terminos": "documentos/convocatorias/ADEL-PRO-013-2026.pdf",
+  "correo": "contabilidadadelcatatumbo@gmail.com",
+  "asunto": "PROPUESTA ADEL-PRO-013-2026 – Un ciclo por hectárea en seis hectáreas (Ábrego, Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen) – Proyecto Cebolla Ocañera – [nombre de la organización]",
+  "entregaFisica": null,
+  "requisitos": [
+   "Persona jurídica con certificado de existencia y representación legal de máximo 30 días y RUT con actividad acorde al objeto",
+   "Documento, RUT y antecedentes (Procuraduría, Contraloría, Policía, medidas correctivas, delitos sexuales y Redam) del representante legal",
+   "Estados financieros 2025 firmados por contador: liquidez ≥ 1,0 y endeudamiento ≤ 70 %",
+   "Declaración de renta del último año y certificado de pago de seguridad social y parafiscales",
+   "Experiencia: de 1 a 4 contratos en los últimos 10 años en proyectos agrícolas o agroecológicos que sumen al menos $54.000.000",
+   "Equipo con un profesional titulado en Agronomía disponible en los meses 4 y 5 y un responsable de coordinación operativa de campo",
+   "Propuesta en tres secciones: documentos habilitantes, propuesta técnica (70 %) y propuesta económica sin IVA por siete capítulos (30 %)",
+   "Garantías de cumplimiento (20 %) y calidad del servicio (10 %) si resulta adjudicatario"
+  ],
+  "cronograma": [
+   {
+    "actividad": "Publicación de la invitación",
+    "fecha": "15 de diciembre de 2026"
+   },
+   {
+    "actividad": "Preguntas y aclaraciones",
+    "fecha": "Hasta el 18 de diciembre de 2026"
+   },
+   {
+    "actividad": "Respuestas a aclaraciones",
+    "fecha": "20 de diciembre de 2026"
+   },
+   {
+    "actividad": "Cierre de recepción de propuestas",
+    "fecha": "29 de diciembre de 2026, 11:59 p.m."
+   },
+   {
+    "actividad": "Evaluación de propuestas",
+    "fecha": "30 de diciembre de 2026 al 6 de enero de 2027"
+   },
+   {
+    "actividad": "Comunicación al seleccionado",
+    "fecha": "7 de enero de 2027"
+   },
+   {
+    "actividad": "Suscripción del contrato",
+    "fecha": "A partir del 8 de enero de 2027"
+   }
+  ]
+ },
+ {
+  "publicado": true,
   "codigo": "ADEL-PRO-003-2026",
   "titulo": "Arrendamiento de oficina operativa en Ocaña",
   "tipo": "Proveedores",
