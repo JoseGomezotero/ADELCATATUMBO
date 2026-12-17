@@ -1,6 +1,75 @@
 [
   {
     "publicado": true,
+    "codigo": "ADEL-PRO-014-2026",
+    "titulo": "Consultoría integral de fortalecimiento organizativo, gobernanza y estrategia comercial de la cebolla ocañera",
+    "tipo": "Contratación",
+    "estado": "auto",
+    "apertura": "2026-12-17",
+    "cierre": "2026-12-31",
+    "hora_cierre": "23:59",
+    "fin_evaluacion": "2027-01-13",
+    "prorroga": null,
+    "prorroga_documento": null,
+    "lugar": "Ocaña, Hacarí, La Playa de Belén, San Calixto y El Carmen",
+    "resumen": "Selección de una persona jurídica para una sola consultoría integral en fortalecimiento organizativo, gobernanza, economía solidaria, concertación territorial, estrategia comercial y soporte logístico de la cadena de valor de la cebolla ocañera, con las cinco organizaciones campesinas del proyecto.",
+    "objeto": "ADEL Catatumbo invita a personas jurídicas legalmente constituidas a presentar propuestas para una consultoría especializada integral, con su soporte logístico (salón, medios técnicos, facilitación y refrigerios), en tres componentes: 1) formación en gestión de recursos, cofinanciación y perfiles de proyecto para infraestructura; 2) gobernanza, economía solidaria, fondos rotatorios, compras colectivas, hoja de ruta territorial y agenda de incidencia; y 3) estrategia comercial diferenciada, mercados institucionales y comercio justo. Integra nueve líneas presupuestales de la partida A.I.3 y se ejecuta con ASOEC, ASOPORDCEDROS, ASOPACA, ASOCAMSANC y ASPROCEMA.",
+    "proyecto": "Cebolla ocañera, raíz de paz: una apuesta por el desarrollo sostenible y el bienestar de las comunidades rurales en el Catatumbo (Expediente 2025-PRYC-11637)",
+    "financiador": "AECID, implementado por ASAD en asocio con la Red ADELCO",
+    "presupuesto": "$118.690.600 COP sin IVA (CUC vigente), distribuido en nueve líneas: AI.3.9, AI.3.10, AI.3.15, AI.3.16, AI.3.19, AI.3.20, AI.3.22, AI.3.28 y AI.3.29",
+    "plazo": "12 meses desde la firma del acta de inicio",
+    "imagen": "documentos/convocatorias/ADEL-PRO-014-2026.jpg",
+    "terminos": "documentos/convocatorias/ADEL-PRO-014-2026.pdf",
+    "correo": "contabilidadadelcatatumbo@gmail.com",
+    "asunto": "PROPUESTA ADEL-PRO-014-2026 – Consultoría Integral Fortalecimiento Organizativo, Gobernanza y Estrategia Comercial Cebolla Ocañera – [nombre de la organización]",
+    "entregaFisica": null,
+    "requisitos": [
+      "Persona jurídica con certificado de existencia y representación legal de máximo 30 días y RUT con actividad acorde al objeto",
+      "Documento, RUT y antecedentes (Procuraduría, Contraloría, Policía, medidas correctivas, delitos sexuales y REDAM) del representante legal",
+      "Estados financieros 2025 firmados por contador: liquidez ≥ 1,0 y endeudamiento ≤ 70 %",
+      "Declaración de renta del último año y certificado de pago de seguridad social y parafiscales",
+      "Experiencia: mínimo un contrato terminado de consultoría, asesoría o asistencia técnica en desarrollo productivo, cadenas de valor, fortalecimiento organizativo o comercialización",
+      "Equipo con hojas de vida y soportes que acredite experiencia en cada uno de los tres componentes técnicos",
+      "Propuesta en tres secciones: documentos habilitantes, propuesta técnica y experiencia (70 %) y propuesta económica sin IVA por cada una de las nueve líneas (30 %)",
+      "Garantías de cumplimiento (20 %) y calidad del servicio (10 %) si resulta adjudicatario"
+    ],
+    "cronograma": [
+      {
+        "actividad": "Publicación de la invitación",
+        "fecha": "17 de diciembre de 2026"
+      },
+      {
+        "actividad": "Preguntas y aclaraciones",
+        "fecha": "Hasta el 19 de diciembre de 2026"
+      },
+      {
+        "actividad": "Respuestas a aclaraciones",
+        "fecha": "21 de diciembre de 2026"
+      },
+      {
+        "actividad": "Cierre de recepción de propuestas",
+        "fecha": "31 de diciembre de 2026, 11:59 p.m."
+      },
+      {
+        "actividad": "Evaluación de propuestas",
+        "fecha": "1 al 10 de enero de 2027"
+      },
+      {
+        "actividad": "Subsanaciones y observaciones a la evaluación",
+        "fecha": "11 y 12 de enero de 2027"
+      },
+      {
+        "actividad": "Comunicación al seleccionado",
+        "fecha": "13 de enero de 2027"
+      },
+      {
+        "actividad": "Suscripción del contrato",
+        "fecha": "A partir del 14 de enero de 2027"
+      }
+    ]
+  },
+  {
+    "publicado": true,
     "codigo": "ADEL-PRO-013-2026",
     "titulo": "Ejecución a todo costo de un ciclo de cebolla ocañera y fríjol en seis hectáreas",
     "tipo": "Contratación",
