@@ -30,7 +30,7 @@ window.CONVOCATORIAS = [
    "Documento, RUT y antecedentes (Procuraduría, Contraloría, Policía, medidas correctivas, delitos sexuales y Redam) del representante legal",
    "Estados financieros 2025 firmados por contador: liquidez ≥ 1,0 y endeudamiento ≤ 70 %",
    "Declaración de renta del último año y certificado de pago de seguridad social y parafiscales",
-   "Experiencia: de 1 a 4 contratos en los últimos 10 años en proyectos agrícolas o agroecológicos que sumen al menos $54.000.000",
+   "Experiencia: de 1 a 4 contratos en los últimos 10 años en proyectos agrícolas o agroecológicos",
    "Equipo con un profesional titulado en Agronomía disponible en los meses 4 y 5 y un responsable de coordinación operativa de campo",
    "Propuesta en tres secciones: documentos habilitantes, propuesta técnica (70 %) y propuesta económica sin IVA por siete capítulos (30 %)",
    "Garantías de cumplimiento (20 %) y calidad del servicio (10 %) si resulta adjudicatario"
