@@ -3,6 +3,71 @@
 window.CONVOCATORIAS = [
  {
   "publicado": true,
+  "codigo": "ADEL-PRO-016-2026",
+  "titulo": "Consultoría, adecuación predial y sistemas de riego por goteo en seis hectáreas",
+  "tipo": "Contratación",
+  "estado": "auto",
+  "apertura": "2026-12-28",
+  "cierre": "2027-01-11",
+  "hora_cierre": "23:59",
+  "fin_evaluacion": "2027-01-15",
+  "prorroga": null,
+  "prorroga_documento": null,
+  "lugar": "Ábrego, Ocaña, San Calixto, La Playa de Belén, Hacarí y El Carmen",
+  "resumen": "Selección de contratista (persona jurídica) para la evaluación y diseño de adecuaciones prediales y el montaje a todo costo de sistemas de riego por goteo y adecuación de reservorios en seis hectáreas, una por municipio.",
+  "objeto": "ADEL Catatumbo invita a personas jurídicas legalmente constituidas a presentar propuestas para un contrato de ejecución integral a todo costo, de naturaleza mixta, en seis hectáreas (una por municipio): consultoría especializada en evaluación y diseño de adecuaciones prediales y planes de infraestructura y dotación (Línea AII.2.2), y mejoramiento predial e infraestructura productiva con sistemas de riego por goteo, conducciones, filtrado, red interna, adecuación del reservorio y bombeo eléctrico en Ábrego (Línea AII.2.1). Incluye aforos, altimetría, diseños hidráulicos, suministro, fletes, montaje, pruebas hidráulicas y capacitación operativa. Las fichas técnicas de los seis predios están en el anexo de los términos.",
+  "proyecto": "Cebolla ocañera, raíz de paz: una apuesta por el desarrollo sostenible y el bienestar de las comunidades rurales en el Catatumbo (Expediente 2025-PRYC-11637)",
+  "financiador": "AECID, implementado por ASAD en asocio con la Red ADELCO",
+  "presupuesto": "$81.403.000 COP sin IVA (CUC vigente): Línea AII.2.1 sistemas de riego y reservorios $65.121.000 y Línea AII.2.2 consultoría y diseños $16.282.000",
+  "plazo": "3 meses desde el acta de inicio (15 días de diseños, 2 meses de suministro y montaje, y 15 días de pruebas y cierre)",
+  "imagen": "documentos/convocatorias/ADEL-PRO-016-2026.jpg",
+  "terminos": "documentos/convocatorias/ADEL-PRO-016-2026.pdf",
+  "correo": "contabilidadadelcatatumbo@gmail.com",
+  "asunto": "PROPUESTA ADEL-PRO-016-2026 – Consultoría, adecuación predial y sistemas de riego (6 municipios) – Proyecto Cebolla Ocañera – [nombre de la organización]",
+  "entregaFisica": null,
+  "requisitos": [
+   "Persona jurídica con certificado de existencia y representación legal de máximo 30 días y RUT con actividad acorde al objeto",
+   "Documento, RUT y antecedentes (Procuraduría, Contraloría, Policía, medidas correctivas, delitos sexuales y REDAM) del representante legal",
+   "Estados financieros 2025 firmados por contador: liquidez ≥ 1,0 y endeudamiento ≤ 70 %",
+   "Declaración de renta del último año y paz y salvo de seguridad social y parafiscales",
+   "Experiencia: de 1 a 4 contratos en los últimos 10 años en infraestructura agrícola, sistemas de riego, consultoría rural o mejoramiento predial",
+   "Equipo con un profesional en Ingeniería Agrícola, Civil o Agronómica para los diseños y un responsable de coordinación e instalación en campo",
+   "Propuesta en tres secciones: documentos habilitantes, propuesta técnica (70 %) y propuesta económica sin IVA por las dos líneas (30 %)",
+   "Garantías de cumplimiento (20 %) y calidad del servicio y obra (10 %) si resulta adjudicatario"
+  ],
+  "cronograma": [
+   {
+    "actividad": "Publicación de la invitación",
+    "fecha": "28 de diciembre de 2026"
+   },
+   {
+    "actividad": "Preguntas y aclaraciones",
+    "fecha": "Hasta el 31 de diciembre de 2026"
+   },
+   {
+    "actividad": "Respuestas a aclaraciones",
+    "fecha": "2 de enero de 2027"
+   },
+   {
+    "actividad": "Cierre de recepción de propuestas",
+    "fecha": "11 de enero de 2027, 11:59 p.m."
+   },
+   {
+    "actividad": "Evaluación de propuestas",
+    "fecha": "Del 12 al 14 de enero de 2027"
+   },
+   {
+    "actividad": "Comunicación al seleccionado",
+    "fecha": "15 de enero de 2027"
+   },
+   {
+    "actividad": "Suscripción del contrato",
+    "fecha": "A partir del 16 de enero de 2027"
+   }
+  ]
+ },
+ {
+  "publicado": true,
   "codigo": "ADEL-PRO-015-2026",
   "titulo": "Profesional en Ingeniería Agronómica",
   "tipo": "Contratación",
