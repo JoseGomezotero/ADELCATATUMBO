@@ -143,9 +143,9 @@ window.CONVOCATORIAS = [
   "apertura": "2026-12-17",
   "cierre": "2026-12-31",
   "hora_cierre": "23:59",
-  "fin_evaluacion": "2027-01-13",
-  "prorroga": null,
-  "prorroga_documento": null,
+  "fin_evaluacion": "2027-01-20",
+  "prorroga": "2027-01-06",
+  "prorroga_documento": "documentos/convocatorias/ADEL-PRO-014-2026-adenda-1.pdf",
   "lugar": "Ocaña, Hacarí, La Playa de Belén, San Calixto y El Carmen",
   "resumen": "Selección de una persona jurídica para una sola consultoría integral en fortalecimiento organizativo, gobernanza, economía solidaria, concertación territorial, estrategia comercial y soporte logístico de la cadena de valor de la cebolla ocañera, con las cinco organizaciones campesinas del proyecto.",
   "objeto": "ADEL Catatumbo invita a personas jurídicas legalmente constituidas a presentar propuestas para una consultoría especializada integral, con su soporte logístico (salón, medios técnicos, facilitación y refrigerios), en tres componentes: 1) formación en gestión de recursos, cofinanciación y perfiles de proyecto para infraestructura; 2) gobernanza, economía solidaria, fondos rotatorios, compras colectivas, hoja de ruta territorial y agenda de incidencia; y 3) estrategia comercial diferenciada, mercados institucionales y comercio justo. Integra nueve líneas presupuestales de la partida A.I.3 y se ejecuta con ASOEC, ASOPORDCEDROS, ASOPACA, ASOCAMSANC y ASPROCEMA.",
@@ -182,24 +182,24 @@ window.CONVOCATORIAS = [
     "fecha": "21 de diciembre de 2026"
    },
    {
-    "actividad": "Cierre de recepción de propuestas",
-    "fecha": "31 de diciembre de 2026, 11:59 p.m."
+    "actividad": "Cierre de recepción de propuestas (ampliado por Adenda N.º 1)",
+    "fecha": "6 de enero de 2027, 11:59 p.m."
    },
    {
     "actividad": "Evaluación de propuestas",
-    "fecha": "1 al 10 de enero de 2027"
+    "fecha": "Del 7 al 17 de enero de 2027"
    },
    {
     "actividad": "Subsanaciones y observaciones a la evaluación",
-    "fecha": "11 y 12 de enero de 2027"
+    "fecha": "18 y 19 de enero de 2027"
    },
    {
     "actividad": "Comunicación al seleccionado",
-    "fecha": "13 de enero de 2027"
+    "fecha": "20 de enero de 2027"
    },
    {
     "actividad": "Suscripción del contrato",
-    "fecha": "A partir del 14 de enero de 2027"
+    "fecha": "A partir del 21 de enero de 2027"
    }
   ]
  },
